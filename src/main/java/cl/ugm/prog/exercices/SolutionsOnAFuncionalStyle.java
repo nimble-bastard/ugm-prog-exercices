@@ -40,8 +40,10 @@ public class SolutionsOnAFuncionalStyle {
 				continue;
 			}
 		}
-        var contador = new Contador(0, 0, 0); 
-        contador = this.conteo(edades, 0, contador);
+        final var contador = this.conteo(
+              edades
+            , 0
+            , new Contador(0, 0, 0));
 		System.out.println("Total de Niños: [" + contador.ninos() + "]");
 		System.out.println("Total de Adolescentes: [" + contador.adolescentes() + "]");
 		System.out.println("Total de Adultos: [" + contador.adultos() + "]");
