@@ -101,7 +101,7 @@ public class SolutionsOnAFuncionalStyle {
 
     private void exercice01() {
         IntStream
-            .rangeClosed(0, 50)
+            .rangeClosed(1, 50)
             .filter(i -> i%5 == 0)
             .forEach(System.out::println);
     }
