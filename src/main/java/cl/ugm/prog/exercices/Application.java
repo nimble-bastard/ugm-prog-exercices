@@ -47,7 +47,6 @@ public class Application {
 			} catch (final InputMismatchException ime) {
 				scan.next();
 				System.out.println("Error: No es un numero entero. Intente de nuevo.");
-				continue;
 			}					
 		} while (!isOk);
 	}
@@ -71,15 +70,11 @@ public class Application {
 					System.out.println("Error, no es un entero valido, vuelve a intentar");
 					i--;
 					continue;
-				} 
-				else {
-					System.out.println("Error, no es un entero valido, vuelve a intentar");
-					i--;
-					continue;	
 				}
 			} catch (final InputMismatchException ime) {
-				System.out.println("Error, no es un entero, vuelve a intentar");
+				scan.next();
 				i--;
+				System.out.println("Error, no es un entero, vuelve a intentar");
 				continue;
 			}
 		}
